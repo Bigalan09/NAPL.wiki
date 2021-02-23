@@ -5,8 +5,8 @@ NAPL provides access to a wide variety of primitives. A sample includes:
 * `char` - Unicode values like 'a', 'α' and '∞'.
 * `bool` - either `true` or `false`.
 * `null`
-* arrays like [1, 2, 3]
-* tuples like (1, true)
+* arrays like `[1, 2, 3]`
+* tuples like `(1, true)`
 
 Variables can always be type annotated. Note that NAPL can also infer types from context.
 
