@@ -4,7 +4,7 @@ NAPL (Not Another Programming Language) is a programming language built purely f
 
 NAPL Wiki provides the language definitions to illustrate the NAPL language.
 
-* [Hello World](Hello World) - A traditional hello world example.
+* [Hello World](https://github.com/Bigalan09/NAPL/wiki/Hello-World) - A traditional hello world example.
 * Primitives - Learn about string, numbers and other primitives.
 * Custom Types - struct and enum.
 * Variable Bindings - mutable bindings.
