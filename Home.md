@@ -6,8 +6,8 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 
 * [Hello World](https://github.com/Bigalan09/NAPL/wiki/Hello-World) - A traditional hello world example.
 * Primitives - Learn about string, numbers and other primitives.
-* Custom Types - struct and enum.
+* Custom Types - `struct` and `enum`.
 * Variable Bindings - mutable bindings.
 * Expressions
 * Flow of Control - if/else, for, and others.
-* Functions - Learn about Methods, Closures and High Order Functions.
+* Functions - Learn about Methods and Closures.
