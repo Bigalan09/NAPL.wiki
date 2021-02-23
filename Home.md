@@ -10,4 +10,4 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 * Variable Bindings - mutable bindings.
 * Expressions
 * Flow of Control - if/else, for, and others.
-* Functions - Learn about Methods and Closures.
+* Functions - Learn about Methods, Closures and High Order Functions.
