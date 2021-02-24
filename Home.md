@@ -7,9 +7,9 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 * [Hello World](https://github.com/Bigalan09/NAPL/wiki/Hello-World) - A traditional hello world example.
 * [Primitives](https://github.com/Bigalan09/NAPL/wiki/Primatives) - Learn about string, numbers and other primitives.
 * [Variable Bindings](https://github.com/Bigalan09/NAPL/wiki/Variable-Bindings) - Mutable bindings.
-* [Expressions]()
-* [Flow of Control]() - if/else, for, and others.
-* [Functions]() - Learn about Methods, Closures and High Order Functions.
+* [Expressions](https://github.com/Bigalan09/NAPL/wiki/Expressions)
+* [Flow of Control](https://github.com/Bigalan09/NAPL/wiki/Flow-of-Control) - if/else, for, and others.
+* [Functions](https://github.com/Bigalan09/NAPL/wiki/Functions) - Learn about Methods, Closures and High Order Functions.
 
 ## Language Specification
 Must Have:
