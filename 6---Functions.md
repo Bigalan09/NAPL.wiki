@@ -6,7 +6,7 @@ fn addPair(a: number, b: number): number {
 }
 ```
 
-## Higher order functions
+## Higher Order Functions
 ```
 fn addPair(a: number, b: number): number {
   return a + b;
@@ -19,7 +19,7 @@ fn do(a: fn): fn {
 print(do(addPair)(1, 2)); // Prints "3".
 ```
 
-## Function recursion.
+## Function Recursion
 ```
 fn fibonacci(n: number): number {
     if (n < 2) {
