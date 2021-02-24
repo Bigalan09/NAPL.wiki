@@ -6,7 +6,6 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 
 * [Hello World](https://github.com/Bigalan09/NAPL/wiki/Hello-World) - A traditional hello world example.
 * [Primitives](https://github.com/Bigalan09/NAPL/wiki/Primatives) - Learn about string, numbers and other primitives.
-* Custom Types - `struct` and `enum`.
 * Variable Bindings - mutable bindings.
 * Expressions
 * Flow of Control - if/else, for, and others.
@@ -15,7 +14,7 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 ## Language Specification
 Must Have:
 - Comments `//` or `/*  */`
-- Statically typed variables but can be defined and the context infered. `var name = "This is NAPL";` or `var name: string = "This is NAPL";`
+- Statically typed variables but can be defined and the context inferred. `var name = "This is NAPL";` or `var name: string = "This is NAPL";`
 - Data types: `string`, `number`, `boolean`, `null`
 - Custom types `struct` and `enum`
 - Variables can be defined as arrays. `var digits = [1, 2, 3]` or `var digits: number[] = [1, 2, 3];`
@@ -29,7 +28,7 @@ fn addPair(a: number, b: number): number {
   return a + b;
 }
 ```
-- Closures
+- Higher order functions
 ```
 fn addPair(a: number, b: number): number {
   return a + b;
