@@ -12,20 +12,16 @@ Variables can always be type annotated. Note that NAPL can also infer types from
 
 ```
 fn main() {
-    // Variables can be type annotated.
+    // Variables must be type annotated.
     var logical: bool = true;
-
-    var a_float: number = 1.0;  // Regular annotation
-
-    // Or a default will be used.
-    var default_float   = 3.0; // `f64`
-    var default_integer = 7;   // `i32`
+    var a_float: number = 1.0;
+    var a_string: string = "hello";
         
     // A mutable variable's value can be changed.
-    var mut mutable = 12; // Mutable `i32`
+    var mut mutable = 12; // Mutable
     mutable = 21;
     
-    // Error! The type of a variable can't be changed.
+    // Error! The type of a variable cannot be changed.
     mutable = true;
 }
 ```
