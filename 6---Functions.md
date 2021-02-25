@@ -1,22 +1,22 @@
 
 ## Functions
 ```
-fn addPair(a: number, b: number): number {
+fn sum(a: number, b: number): number {
   return a + b;
 }
 ```
 
 ## Higher Order Functions
 ```
-fn addPair(a: number, b: number): number {
+fn sum(a: number, b: number): number {
   return a + b;
 }
 
-fn do(a: fn): fn {
+fn wrap(a: Fn()): Fn() {
   return a;
 }
 
-print(do(addPair)(1, 2)); // Prints "3".
+print(wrap(addPair)(1, 2)); // Prints "3".
 ```
 
 ## Function Recursion
