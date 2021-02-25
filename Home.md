@@ -12,6 +12,9 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 * [Functions](https://github.com/Bigalan09/NAPL/wiki/6---Functions) - Learn about Methods and High Order Functions.
 * [Standard Library](https://github.com/Bigalan09/NAPL/wiki/7---Standard-Library) - Helper methods included as standard.
 
+## Why?
+I decided I wanted to educate myself to learn the constructs of a programming language and to challenge myself.
+
 ## Language Specification
 Must Have:
 - Comments `//` or `/*  */`
@@ -23,3 +26,5 @@ Must Have:
 - A basic standard library containing `print()` and `clock()`.
 - Control Flow: `if/else` statements, `while` loop, `for` loop
 - Functions
+Must Be Able To:
+- Bootstrap - bootstrapping is the technique for producing a self-compiling compiler.
