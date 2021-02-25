@@ -12,7 +12,7 @@ fn main () {
 `clock()` returns the milliseconds passed since the start of the program.
 ```
 fn main () {
-  var ms = clock(); // 
+  var ms = clock(); // Gets the milliseconds passed since the start of the program.
   print(ms); // Outputs the returned value of clock
 }
 ```
