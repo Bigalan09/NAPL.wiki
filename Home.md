@@ -19,9 +19,10 @@ Initially I will develop the compiler in Go and my current thought process is to
 ## Language Specification
 **Must Have:**
 - Comments `//` or `/*  */`
-- Statically typed variables but can be defined and the context infered. `var name = "This is NAPL";` or `var name: string = "This is NAPL";`
+- Statically typed variables must be defined. `var name: string = "This is NAPL";`
 - Data types: `string`, `number`, `boolean`, `null`
-- Variables can be defined as arrays. `var digits = [1, 2, 3]` or `var digits: number[] = [1, 2, 3];`
+- Variables can be defined as arrays. `var digits: number[] = [1, 2, 3];`
+- (maybe) Tuples - Defined as `return (1, "string");`
 - Variables are by default immutable, add the keyword ` mut` to make a variable mutable. `var mut name = "name";`
 - Precedence and grouping `var average = (min + max) / 2;`
 - A basic standard library containing `print()` and `clock()`.
