@@ -1,28 +1,24 @@
-NAPL provides type safety via static typing. Variable bindings can be type annotated when declared. However, in most cases, the compiler will be able to infer the type of the variable from the context, heavily reducing the annotation burden.
-
-Values (like literals) can be bound to variables, using the let binding.
+NAPL provides type safety via static typing. Variable bindings must be type annotated when declared.
 
 ## Mutability
-Variable bindings are immutable by default, but this can be overridden using the mut modifier.
+Variable bindings are immutable by default, but this can be overridden using the `mut` modifier.
 ```
 fn main() {
-    var immutable_binding = 1;
-    var mut mutable_binding = 1;
+    var immutable_binding: number = 1;
+    var mut mutable_binding: number = 1;
 
     print("Before mutation: ");
-    print(mutable_binding);
-    print("\n");
+    println(mutable_binding);
 
     // Ok
     mutable_binding += 1;
 
     print("After mutation: ");
-    print(mutable_binding);
-    print("\n");
+    println(mutable_binding);
 
     // Error!
     _immutable_binding += 1;
 }
 
 ```
-The compiler will throw a detailed diagnostic about mutability errors.
+The compiler will throw an errors about mutability.
