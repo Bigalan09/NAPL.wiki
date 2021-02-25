@@ -14,11 +14,12 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 
 ## Why?
 I decided I wanted to educate myself to learn the constructs of a programming language and to challenge myself.
+Initially I will develop the compiler in Go and my current thought process is to transpile NAPL into Go.
 
 ## Language Specification
 **Must Have:**
 - Comments `//` or `/*  */`
-- Statically typed variables but can be defined and the context inferred. `var name = "This is NAPL";` or `var name: string = "This is NAPL";`
+- Statically typed variables but can be defined and the context infered. `var name = "This is NAPL";` or `var name: string = "This is NAPL";`
 - Data types: `string`, `number`, `boolean`, `null`
 - Variables can be defined as arrays. `var digits = [1, 2, 3]` or `var digits: number[] = [1, 2, 3];`
 - Variables are by default immutable, add the keyword ` mut` to make a variable mutable. `var mut name = "name";`
