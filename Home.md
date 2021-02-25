@@ -10,6 +10,7 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 * [Expressions](https://github.com/Bigalan09/NAPL/wiki/4---Expressions)
 * [Flow of Control](https://github.com/Bigalan09/NAPL/wiki/5---Flow-of-Control) - if/else, for, and others.
 * [Functions](https://github.com/Bigalan09/NAPL/wiki/6---Functions) - Learn about Methods and High Order Functions.
+* [Standard Library](https://github.com/Bigalan09/NAPL/wiki/7---Standard-Library) - Helper methods included as standard.
 
 ## Language Specification
 Must Have:
