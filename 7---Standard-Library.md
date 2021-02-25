@@ -9,7 +9,7 @@ fn main () {
 ```
 
 ## Println
-`print()` outputs a string to the console and moves the cursor to a new line.
+`println()` outputs a string to the console and moves the cursor to a new line.
 ```
 fn main () {
   println("Hello"); // Outputs a string to the console and appends a `\n` to the end of the string.
