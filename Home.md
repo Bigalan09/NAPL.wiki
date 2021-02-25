@@ -16,7 +16,7 @@ NAPL Wiki provides the language definitions to illustrate the NAPL language.
 I decided I wanted to educate myself to learn the constructs of a programming language and to challenge myself.
 
 ## Language Specification
-Must Have:
+**Must Have:**
 - Comments `//` or `/*  */`
 - Statically typed variables but can be defined and the context inferred. `var name = "This is NAPL";` or `var name: string = "This is NAPL";`
 - Data types: `string`, `number`, `boolean`, `null`
@@ -26,5 +26,6 @@ Must Have:
 - A basic standard library containing `print()` and `clock()`.
 - Control Flow: `if/else` statements, `while` loop, `for` loop
 - Functions
-Must Be Able To:
+
+**Must Be Able To:**
 - Bootstrap - bootstrapping is the technique for producing a self-compiling compiler.
