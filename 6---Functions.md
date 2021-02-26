@@ -21,7 +21,7 @@ print(wrap(addPair)(1, 2)); // Prints "3".
 
 ## Function Recursion
 ```
-fn fibonacci(n: number): number {
+fn fibonacci(n) {
     if (n < 2) {
         return 1;
     } else {
