@@ -8,7 +8,7 @@ fn sum(a: number, b: number): number {
 
 ## Higher Order Functions
 ```
-fn sum(a: number, b: number): number {
+fn sum(a, b) {
   return a + b;
 }
 
