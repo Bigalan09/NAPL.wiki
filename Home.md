@@ -19,7 +19,7 @@ Initially I will develop the compiler in Go and my current thought process is to
 ## Language Specification
 **Must Have:**
 - Comments `//` or `/*  */`
-- Statically typed variables must be defined. `var name: string = "This is NAPL";`
+- Statically typed variables, however, type can be inferred. `var name: string = "This is NAPL";` or `var name = "This is NAPL";`
 - Data types: `string`, `number`, `boolean`, `null`
 - Variables can be defined as arrays. `var digits: number[] = [1, 2, 3];`
 - (maybe) Tuples - Defined as `return (1, "string");`
